@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <title>لباسکده</title>
+</head>
+<body>
+    <div class="promo-bar">
+        <button class="close-btn">x</button>
+        <span>
+            <a href="">تا 40 درصد تخفیف باورنکردنی در لباسکده! <a href="#" class="promo-login">الان بخر </a></a>
+        </span>
+        
+    <select class="lang-select">
+        <option value="fa" selected>فارسی</option>
+        <option value="en">English</option>
+    </select>
+    </div>
+                            <!----------HRADER---------->
+<header>
+    <div class="container">
+        <div class="logo"><a href="#">لباسکده</a></div>
+        <nav class="home-page">
+            <a href="#" class="home">خانه</a>
+            <a href="#">ارتباط با ما</a>
+            <a href="">درباره ما</a>
+            <a href="/Sign Up.html" class="SignUp">ثبت نام</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="دنبال چی می‌گردی؟">
+            <i class="fas fa-search"></i>
+        </div>
+
+        <div class="icons">
+            <i class="far fa-heart"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </div>
+</header>
+
+
+    <main class="main-content">
+        <div class="sec1">
+            <div class="sidebar-menu">
+                <ul>
+                    <li class="has-submenu">
+                        لباس زنانه
+                        <ul class="submenu">
+                            <li>شومیز</li>
+                            <li>روسری</li>
+                            <li>دامن</li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        لباس مردانه
+                        <ul class="submenu">
+                            <li>کراوات</li>
+                            <li>کت</li>
+                            <li>شلوار</li>
+                        </ul>
+                    </li>
+                    <li>عطر</li>
+                    <li>کیف</li>
+                    <li>کفش</li>
+                    <li>عینک</li>
+                    <li>محصولات ویژه</li>
+                </ul>
+            </div>
+
+            <div class="vertical-divider"></div>
+           
+            <section class="slid-swiper">
+                <div class="swiper">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                    <!-- Slides -->
+                        <div class="swiper-slide"><img src="images\mobile.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images\24.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images\25.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images\mobile.jpg" alt=""></div>
+                    </div>
+
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </section>
+        </div>
+       <!------section 1------>
+
+        <div class="sec2">
+            <div class="product-section">
+                <div class="new">
+                    <div class="left">
+                        <div class="red-line"></div>
+                        <div class="labels">
+                            <div class="title">جدیدترین‌ها</div>
+                        </div>
+                    </div>
+
+                    <div class="timer-bar">
+                        <div class="spi">
+                            <div class="labels">
+                                <div class="subtitle">فروش ویژه</div>
+                            </div>
+                            <div class="timer">
+                                <div class="timer-box">روز <span id="days">00</span></div>
+                                <div class="timer-seporater">:</div>
+                                <div class="timer-box">ساعت <span id="hours">00</span></div>
+                                <div class="timer-seporater">:</div>
+                                <div class="timer-box">دقیقه <span id="minutes">00</span></div>
+                                <div class="timer-seporater">:</div>
+                                <div class="timer-box">ثانیه <span id="seconds">00</span></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="slider-controls">
+                                <button onclick="scrollProducts(1)">→</button>
+                                <button onclick="scrollProducts(-1)">←</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-contaner">
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\62.png" alt=" محصول 1">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">دسته بازی </div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(24)</span></div>
+                    </div>
+
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\61.png" alt=" محصول2 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">کیبورد مشکی</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(22)</span></div>
+                    </div>
+
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\60.png" alt=" محصول3 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">تلویزیون </div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\59.png" alt=" محصول4 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">صندلی چوبی</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\59.png" alt=" 5محصول ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">صندلی چوبی</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+                    </div>
+         
+                    <div class="more-products-wrapper">
+                        <button class="more-products-btn">بقیه محصولات</button>
+                    </div>
+
+                  <div class="separator-line"></div>
+                </div>
+            </div>
+            <!------section 2 ------>
+
+            <div class="sec2">
+              <div class="product-section">
+                <div class="new">
+                    <div class="left">
+                        <div class="red-line"></div>
+                        <div class="labels">
+                            <div class="title">دسته‌بندی‌ها</div>
+                        </div>
+                    </div>
+                   <div class="spi">
+                       <div class="labels">
+                        <div class="subtitle"> جستجو بر اساس دسته‌بندی</div>
+                      </div>
+                   </div>
+                      <div class="slider-controls">
+                        <button onclick="scrollProducts(1)">→</button>
+                        <button onclick="scrollProducts(-1)">←</button>
+                      </div>
+
+    <div class="icon-box-container">
+      <div class="icon-box">
+      <i class="fas fa-mobile-alt"></i>
+      <p>گوشی موبایل</p>
+    </div>
+
+    <div class="icon-box">
+      <i class="fas fa-laptop"></i>
+      <p>رایانه</p>
+    </div>
+
+    <div class="icon-box">
+        <i class="fas fa-clock"></i>
+      <p>ساعت هوشمند</p>
+    </div>
+
+    <div class="icon-box active">
+      <i class="fas fa-camera"></i>
+      <p>دوربین</p>
+    </div>
+
+    <div class="icon-box">
+      <i class="fas fa-headphones-alt"></i>
+      <p>هدفون</p>
+    </div>
+    </div>
+ 
+    <div class="separator-line"></div>
+    <!--------section 3-------->
+
+    <div class="sec2">
+            <div iv class="product-section">
+                <div class="new">
+                    <div class="left">
+                        <div class="red-line"></div>
+                        <div class="labels">
+                            <div class="title">محصولات پرفروش</div>
+                        </div>
+                    </div>
+    <div class="labels">
+        <div class="subtitle-row">
+        <div class="subtitle">جستجو بر اساس پرفروش‌ترین‌ها</div>
+            <button class="view-all">تماشای همه </button>
+        </div>
+    </div>
+                </div>  
+            </div>
+                <div class="product-contaner">
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\Frame 605.png" alt=" محصول1 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">کاپشن مردانه قرمز</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+
+                <div class="product-contaner">
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\57.png" alt="محصول2 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">کیف چرم قهوه‌ای</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+
+                <div class="product-contaner">
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\56.png" alt=" محصول3 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">اسپیکر بلوتوثی</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+
+                    
+                <div class="product-contaner">
+                    <div class="product-cart">
+                        <div class="image-wrapper">
+                            <img src="images\55.png" alt=" محصول4 ">
+                            <div class="discount-badge">20%</div>
+                            <div class="action-icon">
+                                <div class="like">❤</div>
+                                <div class="view">👁</div>
+                            </div>
+                            <div class="add-to-cart">افزودن به سبد خرید</div>
+                        </div>
+                        <div class="product-name">کتابخانه چوبی</div>
+                        <div class="price">
+                            <div class="old-price">15,000</div>
+                            <div class="new-price">8,000</div>
+                        </div>
+                        <div class="rating">★★★★☆<span>(23)</span></div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!----------section 4---------->
+
+<div class="black-banner">
+  <div class="banner-category">دسته‌بندی</div>
+  <div class="banner-content">
+    <div class="banner-left">
+      <img src="images\radioo.png" alt="تصویر" />
+    </div>
+    <div class="banner-right">
+      <div class="banner-text">
+        <h2>تجربه‌ای نو در موسیقی</h2>
+        <p>کیفیت صدای بی‌نظیر برای هر لحظه</p>
+      </div>
+      <div class="timer">
+        <div class="time-box">
+          <span>23</span>
+          <small>ساعت</small>
+        </div>
+        <div class="time-box">
+          <span>05</span>
+          <small>دقیقه</small>
+        </div>
+        <div class="time-box">
+          <span>59</span>
+          <small>ثانیه</small>
+        </div>
+      </div>
+      <button class="buy-btn">همین حالا بخر</button>
+    </div>
+  </div>
+</div>
+<!--------section 5 -------->
+
+    <div class="sec2">
+            <div class="product-section">
+                <div class="new">
+                    <div class="left">
+                        <div class="red-line"></div>
+                        <div class="labels">
+                            <div class="title">محصولات ما </div>
+                        </div>
+                    </div>
+    <div class="labels">
+        <div class="sub"> جستجو محصولات ما</div>
+    </div>
+    <div class="slider-controls">
+        <button onclick="scrollProducts(1)">→</button>
+        <button onclick="scrollProducts(-1)">←</button>
+    </div>
+       </div>  
+ </div>
+
+ <div class="product-section">
+
+    <div class="product-grid">
+     <div class="product-cart">
+  <div class="image-wrapper">
+    <img src="images\Frame 604.png" alt="محصول 1">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">غذای حیوانات خانگی</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>
+
+  <div class="product-cart">
+  <div class="image-wrapper">
+    <img src="images\Frame 604 (1).png" alt="محصول 2">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">دوربین دیجیتال</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>
+
+  <div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\6044.png" alt="محصول 3">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">لپ‌تاپ مشکی</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>
+       
+<div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\Frame 605.png" alt="محصول 4">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">کاپشن مردانه قرمز</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>
+              
+<div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\Frame 608.png" alt="محصول 5">
+    <div class="discount">20%</div>
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">ماشین بازی قرمز</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>       
+
+<div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\64.png" alt="محصول 6">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">دسته بازی مشکی</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>                 
+          
+<div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\65.png" alt="محصول 7">
+        <div class="discount">20%</div>
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">کاپشن مردانه سورمه‌ای</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>  
+                   
+   <div class="product-card">
+  <div class="image-wrapper">
+    <img src="images\63.png" alt="محصول 8">
+    <div class="action-icon">
+      <div class="like">❤</div>
+      <div class="view">👁</div>
+    </div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="card-content">
+    <div class="product-name">کفش ورزشی زرد</div>
+    <div class="price-rating">
+      <div class="new-price">8,000</div>
+      <div class="rating">★★★★☆<span>(23)</span></div>
+    </div>
+  </div>
+</div>  
+</div>
+</section>
+
+<div class="button-wrapper">
+  <button class="viewa">مشاهده همه محصولات</button>
+</div>
+
+<!------section 6------>
+
+<section class="sec-title-bar">
+  <div class="contain">
+    <div class="r-text">
+        جدیدترین محصولات (4)
+    </div>
+    <div class="l-box">
+      <span>بازگشت به سبد </span>
+    </div>
+  </div>
+</section>
+
+<div class="pro-wrapper">
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\57.png" alt="محصول 1">
+    <div class="discount-badge">20%</div>
+    <div class="trash-icon"><i class="fas fa-trash"></i></div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name"> کیف قهوه‌ای</div>
+  <div class="price">
+    <div class="old-price">15,000</div>
+    <div class="new-price">8,000</div>
+  </div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\56.png" alt="محصول 2">
+    <div class="trash-icon"><i class="fas fa-trash"></i></div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">اسپیکر مشکی</div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\64.png" alt="محصول 3">
+    <div class="trash-icon"><i class="fas fa-trash"></i></div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">دسته بازی</div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\65.png" alt="محصول 4">
+    <div class="trash-icon"><i class="fas fa-trash"></i></div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">کاپشن مردانه</div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+</div>
+</div>
+
+<div class="sec2">
+            <div class="pro-section">
+                <div class="new">
+                    <div class="left">
+                        <div class="red-line">
+                        <div class="custom-box">نمایش همه </div>
+                        </div>
+
+                        <div class="lab">
+                            <div class="title">فقط برای شما </div>
+                        </div>
+                    </div>
+    <div class="lab">
+    </div>
+
+<div class="pro-wrapper">
+    <div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\6044.png" alt="محصول 1">
+    <div class="discount-badge">20%</div>
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">لپ‌تاپ مشکی</div>
+  <div class="price">
+    <div class="old-price">15,000</div>
+    <div class="new-price">8,000</div>
+  </div>
+<div class="rat">★★★★☆<span>(23)</span></div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\60.png" alt="محصول 2">
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="product-name">تلویزیون</div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+<div class="rat">★★★★☆<span>(23)</span></div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\62.png" alt="محصول 3">
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">دسته بازی </div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+   <div class="rat">★★★★☆<span>(23)</span></div>
+</div>
+
+<div class="pro-cart">
+  <div class="image-wrap">
+    <img src="images\61.png" alt="محصول 4">
+    <div class="add-to-cart">افزودن به سبد خرید</div>
+  </div>
+  <div class="pro-name">کیبوردمشکی</div>
+  <div class="price">
+    <div class="new-price">8,000</div>
+  </div>
+  <div class="rat">★★★★☆<span>(23)</span></div>
+</div>
+ </div>   
+    </main>
+
+     <div class="footer">
+    <div class="footer-column">
+      <h4>Lebaskade</h4>
+      <p>با ثبت ایمیل ۵٪ تخفیف بگیرید</p>
+      <div class="footer-column email-box">
+  <p>Subscibe</p>
+  <div class="input-email">
+    <input type="email" placeholder="ایمیل شما">
+    <i class="far fa-paper-plane send-icon"></i>
+  </div>
+</div>
+
+    </div>
+    <div class="footer-column">
+      <h4>پشتیبانی</h4>
+      <p>تهران، ایران</p>
+      <p>Lebaskade@gmail.com</p>
+      <p>98-912-0000000+</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>حساب کاربری</h4>
+      <p>ورود / ثبت نام</p>
+      <p>علاقه‌مندی‌ها</p>
+      <p>سبد خرید</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>لینک سریع</h4>
+      <p>قوانین</p>
+      <p>سوالات متداول</p>
+      <p>تماس</p>
+    </div>
+
+<div class="footer-column">
+  <h4>دانلود اپلیکیشن</h4>
+  <p>روش‌های دانلود</p>
+         
+
+  <div class="footer-column-download">
+    <div class="barcode">
+      <img src="images\Qr Code.png" alt="بارکد دانلود اپ" />
+    </div>
+
+    <div class="app-boxes-vertical">
+      <div class="app-box">
+        <i class="fab fa-android"></i>
+        <span> Google Play </span>
+      </div>
+      <div class="app-box">
+        <i class="fab fa-apple"></i>
+        <span> App Store </span>
+      </div>
+    </div>
+  </div>
+  
+<div class="social-footer-icons">
+  <i class="fab fa-facebook-f"></i>
+  <i class="fab fa-twitter"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-linkedin-in"></i>
+</div>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+const swiper = new Swiper('.swiper', {
+  direction: 'horizontal',
+  loop: true,
+  
+  pagination: {
+    el: '.swiper-pagination',
+  },
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+  scrollbar: {
+    el: '.swiper-scrollbar',
+  },
+});
+
+const endDate = new Date();
+endDate.setDate(endDate.getDate() + 2);
+
+function updateTimer() {
+const now = new Date();
+const diff = endDate - now;
+const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+const minutes = Math.floor((diff / (1000 * 60)) % 60);
+const seconds = Math.floor((diff / 1000) % 60);
+
+document.getElementById("days").textContent = String(days).padStart(2, '0');
+document.getElementById("hours").textContent = String(hours).padStart(2, '0');
+document.getElementById("minutes").textContent = String(minutes).padStart(2, '0');
+document.getElementById("seconds").textContent = String(seconds).padStart(2, '0');
+}
+
+setInterval(updateTimer, 1000);
+updateTimer();
+
+function scrollProducts(direction) {
+const container = document.getElementById("products");
+container.scrollBy({ left: direction * 200, behavior: 'smooth' });
+}
+
+    </script>
+</body>
+</html>
